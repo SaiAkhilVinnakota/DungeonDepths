@@ -1,0 +1,37 @@
+# Private project documentation
+/AGENTS.md
+/GEMINI.md
+/README.md
+/CHANGELOG.md
+
+# Internal game design documentation
+/docs/PROJECT_MASTER_CONTEXT.md
+/docs/GAME_DESIGN.md
+/docs/ARCHITECTURE.md
+/docs/DEVELOPMENT_ROADMAP.md
+/docs/DEVELOPMENT_STATUS.md
+/docs/DECISION_LOG.md
+/docs/AI_HANDOFF.md
+
+/gitignore-snippet.txt
+
+# Dependencies and generated output
+/node_modules/
+/dist/
+/coverage/
+*.tsbuildinfo
+
+# Local configuration and temporary files
+.env
+.env.*
+!.env.example
+*.local
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
